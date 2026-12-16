@@ -25,4 +25,4 @@ Full-stack developer and AI engineer from Odesa, Ukraine — **12+ years, 300+ p
 Estimate your project with the free [cost calculator](https://kriatiz.com/en/tools/calculator/).
 
 ---
-🇺🇦 [kriatiz.com](https://kriatiz.com/) (UA) · [kriatiz.com/ru](https://kriatiz.com/ru/) (RU) ·  [kriatiz.com](https://kriatiz.com/)
+[kriatiz.com](https://kriatiz.com/) (UA) · [kriatiz.com/ru](https://kriatiz.com/ru/) (RU) · [kriatiz.com/en](https://kriatiz.com/en/) (EN)
